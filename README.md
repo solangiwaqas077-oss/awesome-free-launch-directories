@@ -33,6 +33,7 @@ A community-curated index of **zero-cost product launch directories, SaaS compar
 
 - **[Indie Hackers Products](https://www.indiehackers.com/products)** – Community-verified directory of bootstrapped products and transparent revenue journeys.
 - **[BetaList](https://betalist.com)** – Early-stage startup showcase connecting upcoming launches with early adopters.
+- **[CodeTrendy](https://codetrendy.com/)** – Directory where builders list and discover new startups, dev tools and online products; the free listing needs a homepage badge, paid plans start at $19.
 - **[Launching Next](https://www.launchingnext.com)** – Curated catalog of newly launched startups, SaaS apps, and tech concepts.
 - **[Startup Buffer](https://startupbuffer.com)** – Free startup submission directory for permanent catalog indexing and founder visibility.
 - **[OpenAlternative](https://openalternative.co)** – Discovery hub dedicated to open-source alternatives to popular commercial SaaS tools.
