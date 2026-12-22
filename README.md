@@ -54,6 +54,7 @@ A community-curated index of **zero-cost product launch directories, SaaS compar
 
 - **[There's An AI For That](https://theresanaiforthat.com)** – Massive aggregator indexing AI tools by specific tasks and workflows.
 - **[Futurepedia](https://www.futurepedia.io)** – Curated AI directory and newsletter reaching tech enthusiasts and creators.
+- **[Tool Index](https://toolindex.net)** – Curated directory of AI tools, SaaS and developer software, free with a link back.
 - **[Toolify.ai](https://www.toolify.ai)** – Categorized AI tools database tracking monthly traffic and category growth.
 - **[TopAI.tools](https://topai.tools)** – Searchable index comparing free and freemium AI web utilities.
 
