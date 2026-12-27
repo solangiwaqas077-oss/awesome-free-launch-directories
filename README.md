@@ -26,6 +26,7 @@ A community-curated index of **zero-cost product launch directories, SaaS compar
 - **[Fazier](https://fazier.com)** – Minimalist product launch directory helping makers earn early traffic, feedback, and indexed links.
 - **[DevHunt](https://devhunt.org)** – Open-source launchpad focused exclusively on developer tools, APIs, and CLI utilities.
 - **[TinyLaunch](https://www.tinylaunch.com)** – Daily showcase celebrating focused side projects and lightweight web tools.
+- **[RankInPublic](https://rankinpublic.xyz/agents)** – Curated SaaS directory and weekly tournament launchpad (DR 55) with a keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`) and free dofollow via badge or social mention.
 
 ---
 
