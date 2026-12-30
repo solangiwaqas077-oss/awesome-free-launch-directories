@@ -44,6 +44,7 @@ A community-curated index of **zero-cost product launch directories, SaaS compar
 
 - **[SaaSHub](https://www.saashub.com)** – Independent software marketplace generating competitor comparison pages and verified product alternatives.
 - **[AlternativeTo](https://alternativeto.net)** – Crowdsourced software recommendation engine ideal for web apps offering free tiers.
+- **[Altworthy](https://altworthy.com/submit)** – Free comparison directory for software that no tech giant owns. Makers verify their domain and submit products for review.
 - **[SourceForge](https://sourceforge.net)** – High-authority software catalog indexing open-source and web-based business utilities.
 - **[G2](https://www.g2.com)** – B2B software review marketplace building long-term buyer trust through verified reviews.
 - **[Capterra](https://www.capterra.com)** – Business software comparison platform filtered by features, pricing, and deployment.
