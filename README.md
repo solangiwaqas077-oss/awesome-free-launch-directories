@@ -26,6 +26,7 @@ A community-curated index of **zero-cost product launch directories, SaaS compar
 - **[Fazier](https://fazier.com)** – Minimalist product launch directory helping makers earn early traffic, feedback, and indexed links.
 - **[DevHunt](https://devhunt.org)** – Open-source launchpad focused exclusively on developer tools, APIs, and CLI utilities.
 - **[TinyLaunch](https://www.tinylaunch.com)** – Daily showcase celebrating focused side projects and lightweight web tools.
+- **[LaunchMori](https://launchmori.com)** – Daily product launch directory with a free listing queue, community votes, Coming Soon pages and free SEO/AI search readiness checkers. Optional Publish now $14; Spotlight $49/7 days and Featured $129/30 days for published listings.
 
 ---
 
